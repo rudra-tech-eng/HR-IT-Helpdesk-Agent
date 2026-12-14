@@ -1,4 +1,5 @@
 
+
 def helpdesk_agent(question):
     question = question.lower()
 
@@ -16,3 +17,12 @@ def helpdesk_agent(question):
 
 
 print("Welcome to HR-IT Helpdesk Agent!")
+
+while True:
+    question = input("How can I help you? ")
+
+    if question.lower() == "exit":
+        print("Goodbye!")
+        break
+
+    print(helpdesk_agent(question))
